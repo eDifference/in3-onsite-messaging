@@ -19,3 +19,7 @@
 ## [1.0.4] - 2024-03-14
 ### Changed
 - Rebranding IN3 module to iDeal IN3 with new logo and styling
+
+## [1.0.5] - 2025-08-26
+### Changed
+- Magento 2.4.8 compatible
