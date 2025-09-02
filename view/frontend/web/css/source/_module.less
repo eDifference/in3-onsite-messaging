@@ -13,26 +13,24 @@
 
 @font-face {
     font-family: 'LexendDeca';
-    src: url('../fonts/LexendDeca.woff2') format('woff2'),
-    url('../fonts/LexendDeca.woff') format('woff'),
-    url('../fonts/LexendDeca.ttf') format('truetype');
+    src: url('../fonts/LexendDeca.woff2') format('woff2'), url('../fonts/LexendDeca.woff') format('woff'), url('../fonts/LexendDeca.ttf') format('truetype');
     font-weight: 300;
     font-style: normal;
     font-display: swap;
 }
 
 .in3 {
-    position: relative;
-    display: inline-flex;
     align-items: center;
+    display: inline-flex;
+    position: relative;
 
     div {
         &.logo {
             display: block;
             height: 37px;
             margin-bottom: initial;
-            padding: 5px 5px 5px 0;
             max-width: initial;
+            padding: 5px 5px 5px 0;
             width: 85px;
 
             svg {
@@ -128,12 +126,12 @@
 }
 
 .checkout-cart-index {
-    #in3 {
-        flex-wrap: wrap;
-    }
-
     .cart-summary {
         .in3 {
+            &.wrapper {
+                flex-wrap: wrap;
+            }
+
             margin: 0;
             width: 100%;
 
@@ -200,8 +198,8 @@
                 width: 98%;
 
                 .in3-widget {
-                    width: 90%;
                     margin-top: 10px;
+                    width: 90%;
                 }
             }
         }
