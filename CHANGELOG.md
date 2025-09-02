@@ -24,3 +24,4 @@
 ### Changed
 - Magento 2.4.8 compatible
 - CSS styling conventions and improvements
+- Replaced inline IN3 Logo to img src file
