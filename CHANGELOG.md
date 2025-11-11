@@ -25,3 +25,9 @@
 - Magento 2.4.8 compatible
 - CSS styling conventions and improvements
 - Replaced inline IN3 Logo to img src file
+ 
+## [1.0.6] - 2025-11-11
+### Changed
+- Rebranding from iDeal IN3 to IN3
+- CSS styling conventions and improvements to match IN3 style
+- Replaced inline Logo's

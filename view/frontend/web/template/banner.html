@@ -1,7 +1,13 @@
 <!-- ko if: isVisible() -->
 <div data-bind="attr: {class: 'in3 ' + getTheme()}">
     <div class="logo">
-        <img data-bind="attr: { src: require.toUrl('Edifference_In3OnsiteMessaging/images/ideal-in3.svg') }" />
+        <!-- ko if: getTheme() === 'dark' -->
+        <img data-bind="attr: { src: require.toUrl('Edifference_In3OnsiteMessaging/images/in3-dark.svg') }" />
+        <!-- /ko -->
+
+        <!-- ko if: getTheme() === 'light' -->
+        <img data-bind="attr: { src: require.toUrl('Edifference_In3OnsiteMessaging/images/in3-light.svg') }" />
+        <!-- /ko -->
     </div>
     <div class="in3-widget">
         <div class="in3-widget-container">
