@@ -1,14 +1,15 @@
 <?php
-declare(strict_types = 1);
+
+declare(strict_types=1);
 
 namespace Edifference\In3OnsiteMessaging\Model\Config\Source;
 
-use Magento\Framework\Option\ArrayInterface;
+use Magento\Framework\Data\OptionSourceInterface;
 
 /**
  * @copyright (c) eDifference 2022
  */
-class Locations implements ArrayInterface
+class Locations implements OptionSourceInterface
 {
     public const PRODUCT_PAGE = 'product_page';
     public const SHOPPING_CART = 'shopping_cart';

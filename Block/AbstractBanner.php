@@ -1,5 +1,6 @@
 <?php
-declare(strict_types = 1);
+
+declare(strict_types=1);
 
 namespace Edifference\In3OnsiteMessaging\Block;
 
@@ -72,7 +73,7 @@ abstract class AbstractBanner extends Template
      * Check if location of banner is in configured location list and should show
      *
      * @param string $location
-     * @return bool
+     * @return boolean
      */
     public function isValidLocation(string $location): bool
     {

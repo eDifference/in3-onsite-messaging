@@ -1,5 +1,6 @@
 <?php
-declare(strict_types = 1);
+
+declare(strict_types=1);
 
 namespace Edifference\In3OnsiteMessaging\Model;
 
@@ -32,11 +33,10 @@ class Config
 
     /**
      * Get locations which should display the banner
-     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return array
      */
-    public function getLocations($scopeCode = null): array
+    public function getLocations(ScopeConfigInterface|int|string|null $scopeCode = null): array
     {
         $value = $this->scopeConfig->getValue(
             self::XML_PATH_FRONTEND_LOCATIONS,
@@ -51,11 +51,10 @@ class Config
 
     /**
      * Get the theme for the banner
-     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return string
      */
-    public function getTheme($scopeCode = null): string
+    public function getTheme(ScopeConfigInterface|int|string|null $scopeCode = null): string
     {
         return (string) $this->scopeConfig->getValue(
             self::XML_PATH_FRONTEND_THEME,
@@ -66,11 +65,10 @@ class Config
 
     /**
      * Get the min price of the product or quote to show the label
-     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return int
      */
-    public function getMinPrice($scopeCode = null): int
+    public function getMinPrice(ScopeConfigInterface|int|string|null $scopeCode = null): int
     {
         return (int) $this->scopeConfig->getValue(
             self::XML_PATH_PRICE_MIN,
@@ -81,11 +79,10 @@ class Config
 
     /**
      * Get the min price of the product or quote to show the label
-     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return int
      */
-    public function getMaxPrice($scopeCode = null): int
+    public function getMaxPrice(ScopeConfigInterface|int|string|null $scopeCode = null): int
     {
         return (int) $this->scopeConfig->getValue(
             self::XML_PATH_PRICE_MAX,

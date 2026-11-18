@@ -31,3 +31,8 @@
 - Rebranding from iDeal IN3 to IN3
 - CSS styling conventions and improvements to match IN3 style
 - Replaced inline Logo's
+
+## [1.0.7] - 2026-11-18
+### Changed
+- Magento 2.4.9 compatible
+- PHP8.5 compatible

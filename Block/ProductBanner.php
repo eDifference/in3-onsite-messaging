@@ -1,5 +1,6 @@
 <?php
-declare(strict_types = 1);
+
+declare(strict_types=1);
 
 namespace Edifference\In3OnsiteMessaging\Block;
 
@@ -44,7 +45,7 @@ class ProductBanner extends AbstractBanner
      *
      * @return string
      */
-    protected function _toHtml()
+    protected function _toHtml():  string
     {
         if (!$this->isValidLocation(Locations::PRODUCT_PAGE)) {
             return '';
@@ -78,7 +79,7 @@ class ProductBanner extends AbstractBanner
      * Check if the productType has a banner restriction
      *
      * @param Product $product
-     * @return bool
+     * @return boolean
      */
     private function hasProductTypeRestriction(Product $product): bool
     {
