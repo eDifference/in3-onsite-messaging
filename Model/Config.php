@@ -33,6 +33,7 @@ class Config
 
     /**
      * Get locations which should display the banner
+     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return array
      */
@@ -51,6 +52,7 @@ class Config
 
     /**
      * Get the theme for the banner
+     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return string
      */
@@ -65,6 +67,7 @@ class Config
 
     /**
      * Get the min price of the product or quote to show the label
+     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return int
      */
@@ -79,6 +82,7 @@ class Config
 
     /**
      * Get the min price of the product or quote to show the label
+     *
      * @param int|string|ScopeConfigInterface|null $scopeCode
      * @return int
      */
