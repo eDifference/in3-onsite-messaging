@@ -1,5 +1,6 @@
 <?php
-declare(strict_types = 1);
+
+declare(strict_types=1);
 
 namespace Edifference\In3OnsiteMessaging\Block;
 
@@ -15,7 +16,7 @@ class CartBanner extends AbstractBanner
      *
      * @return string
      */
-    protected function _toHtml()
+    protected function _toHtml(): string
     {
         if (!$this->isValidLocation(Locations::SHOPPING_CART)) {
             return '';
